@@ -484,8 +484,6 @@ rules:
   - "RULE-SET,steamCN,DIRECT"
   - "RULE-SET,download,DIRECT"
   - "DOMAIN,fandai.ikuu.cc.cd,DIRECT"
-  - "DOMAIN,emos.ikuu.cc.cd,DIRECT"
-  - "DOMAIN,emos.idaa.eu.org,DIRECT"
   - "DOMAIN-SUFFIX,github.com,美国自动"
 
   # === 智能AI分流规则 - 最高优先级 ===
