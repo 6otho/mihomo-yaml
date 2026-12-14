@@ -209,13 +209,6 @@ rule-providers:
     interval: 86400
     format: yaml
     type: http
-  emby_domain:
-    url: https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Emby/Emby.yaml
-    path: ./ruleset/emby_domain.yaml
-    behavior: classical
-    interval: 86400
-    format: yaml
-    type: http
   dns_leak:
     type: http
     url: https://gh.ikuu.eu.org/https://raw.githubusercontent.com/6otho/Loon_tool/refs/heads/main/Rule/Prevent_DNS_Leaks.list
@@ -516,8 +509,6 @@ rules:
   - "RULE-SET,telegram_domain,电报聊天"
   - "RULE-SET,telegram_ip,电报聊天"
   - "RULE-SET,private,手动选择"
-  - "RULE-SET,netflix_domain,奈飞电影"
-  - "RULE-SET,emby_domain,奈飞电影"
   - "RULE-SET,bing,谷歌搜索"
   
   # === 全局 Steam 规则 ===
